@@ -1,5 +1,5 @@
 package Bucles;
-
+import java.util.Scanner;
 /**
  * Ejercicio_3_11
  */

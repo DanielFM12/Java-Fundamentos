@@ -1,5 +1,5 @@
 package Condicionales;
-
+import java.util.Scanner;
 /**
 Sabiéndo que para calcular la letra de un documento nacional de identidad el
 algoritmo es el siguiente:

@@ -1,5 +1,5 @@
 package Bucles;
-
+import java.util.Scanner;
 /**
 Escribir todos los múltiplos de 7 menores que 100
  */

@@ -1,5 +1,5 @@
 package Condicionales;
-
+import java.util.Scanner;
 /**
 en una granja se compra diariamente una cantidad (comidaDiaria) de comida 
 para los animales. el número de animales a alimentar (todos de la misma 

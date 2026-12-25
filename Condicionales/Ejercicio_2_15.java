@@ -1,5 +1,5 @@
 package Condicionales;
-
+import java.util.Scanner;
 /**
 idear un programa que solicite al usuario un número comprendido entre 1 y 7,
 correspondiente a un dia de la semana. se debe mostrar el nombre del dia de
