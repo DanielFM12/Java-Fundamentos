@@ -10,6 +10,23 @@ el problema planteado.
  */
 public class Ejercicio_3_9 {
     public static void main(String[] args) {
-        
+        Scanner sc = new Scanner(System.in);
+
+        int etiqueta=0,etiquetaArbolMasAlto=0; double altura, alturaArbolMasAlto=0;
+        do {
+            System.out.println("Etiqueta N°"+etiqueta);
+            System.out.print("Ingrese la Altura del Arbol en centímetros: ");
+            altura = sc.nextDouble();
+            System.out.println();
+
+            if(altura>alturaArbolMasAlto){
+                etiquetaArbolMasAlto=etiqueta;
+                alturaArbolMasAlto=altura;
+            }
+            
+            etiqueta++;
+        } while (altura != -1);
+
+        System.out.println("El arbol mas alto, es el de etiqueta: "+etiquetaArbolMasAlto+" y altura: "+alturaArbolMasAlto);
     }
 }
