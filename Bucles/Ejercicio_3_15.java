@@ -19,6 +19,32 @@ resultado un total de 5 numeros primos.
  */
 public class Ejercicio_3_15 {
     public static void main(String[] args) {
-        
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Ingrese un num: ");
+        int num = sc.nextInt();
+
+        //boolean esPrimo = false; 
+        int cont;
+        for(int j=1;j<=num;j++){
+            cont=0;
+            for(int i=1;i<=j;i++){
+                //System.out.println(num+" ÷ "+i+" = "+(num/i)+" | "+num+" % "+i+" = "+(num%i) );
+                if(j%i==0){
+                    cont++;
+                }
+            }
+            if(j==1){
+                System.out.println(j+" -> Primo");
+            } else if(cont==2){
+                //esPrimo=true;
+                System.out.println(j+" -> Primo");
+            } else{
+                System.out.println(j+"-> No Primo");
+            }
+
+        }
+        //System.out.print("8/1 "+8/1+" 8%1 "+8%1+" 8/8 "+(8/8)+" 8%8 "+8%8+" 8/7 "+8/7+" 8%7 "+8%7);
+        //System.out.print("7/1 "+7/1+" 7%1 "+7%1+" 7/7 "+(7/7)+" 7%7 "+7%7+" 7/6 "+7/6+" 7%6 "+7%6);
     }
 }
